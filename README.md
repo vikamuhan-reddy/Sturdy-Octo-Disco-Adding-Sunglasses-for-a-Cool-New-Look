@@ -97,7 +97,8 @@ plt.show()
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="1110" height="537" alt="image" src="https://github.com/user-attachments/assets/41793c19-e7b8-4574-8597-99812307019b" />
+
 
 
 ## Applications
