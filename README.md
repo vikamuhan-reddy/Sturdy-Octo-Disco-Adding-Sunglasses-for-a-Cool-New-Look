@@ -97,7 +97,8 @@ plt.show()
 ```
 
 ## Output
-<img width="1110" height="537" alt="image" src="https://github.com/user-attachments/assets/41793c19-e7b8-4574-8597-99812307019b" />
+<img width="1097" height="530" alt="image" src="https://github.com/user-attachments/assets/5ce744e9-02bc-4fae-af43-8155ec9b4e8b" />
+
 
 
 
