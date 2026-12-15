@@ -121,5 +121,3 @@ plt.show()
 ## Conclusion
 
 Sturdy Octo Disco demonstrates how basic computer vision techniques can be used to create an interesting image transformation. By combining OpenCV, NumPy, ROI extraction, masking, and arithmetic operations, sunglasses can be overlaid onto photographs.
-
-Feel free to fork, explore, and customize the project!
